@@ -24,6 +24,11 @@ Me importa que los sistemas sean útiles, mantenibles y comprensibles para quien
 **Backend y datos:** Python · FastAPI · PostgreSQL · pgvector · Qdrant<br>
 **Integración y operación:** Odoo · APIs REST · Linux · Docker · Apache APISIX · Git
 
+## Proyectos abiertos
+
+- [Memory Hub](https://github.com/jesuscorner/memory-hub): capa de memoria para agentes de IA con Postgres, pgvector y Qdrant opcional, aislamiento entre clientes en la propia base de datos, búsqueda híbrida, servidor MCP y SDK en TypeScript. Incluye un [estudio técnico](https://github.com/jesuscorner/memory-hub/blob/main/docs/STUDY.md) reproducible que lo compara con mem0 en el benchmark LoCoMo. La construí para los agentes internos de Dynaptia, donde estuvo en producción.
+- [odoo-mcp-readonly](https://github.com/jesuscorner/odoo-mcp-readonly): servidor MCP para que asistentes como Claude o ChatGPT consulten Odoo sin poder escribir, con lista de modelos y campos permitidos, límites y OAuth. Sale del MCP que usamos en producción en Dynaptia.
+
 ## Base en seguridad
 
 También vengo de las comunicaciones seguras y el análisis de protocolos. Estos repositorios públicos reúnen trabajo sobre seguridad en dispositivos con recursos limitados y verificación formal:
